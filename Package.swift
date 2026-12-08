@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ChannelIOFront",
-            url: "https://mobile-static.channel.io/ios/13.4.0/spm-xcframework.zip",
-            checksum: "d121afebb513d4805dee2ba749a55e629c6557d65d4b5bba73a0df1d84a2b203"
+            url: "https://mobile-static.channel.io/ios/13.4.1/spm-xcframework.zip",
+            checksum: "0867f5125031c7bfe398fe78960a693530465fc4669e13b0b9b7af57db754ee2"
         ),
         // NOTE: targets 안에 binaryTarget 하나만 존재할 경우 SPM Framework 추가 목록에 노출되지 않는 버그가 있어
         // 이를 방지하기 위한 Stub target을 추가합니다 - finn. 2023.02.23
